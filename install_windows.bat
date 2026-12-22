@@ -1,0 +1,15 @@
+@echo off
+chcp 65001 >nul
+echo === تثبيت متطلبات منظم نسخ Google Photos الاحتياطية ===
+python -m venv .venv
+if errorlevel 1 (
+    echo فشل إنشاء البيئة الافتراضية. تأكد من تثبيت Python 3.10 أو أحدث.
+    pause
+    exit /b 1
+)
+call .venv\Scripts\activate.bat
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+echo.
+echo تم التثبيت بنجاح! يمكنك الآن تشغيل البرنامج عبر run_windows.bat
+pause
