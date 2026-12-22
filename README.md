@@ -39,7 +39,7 @@
 
 ### المتطلبات
 - نظام **Windows 10** أو **Windows 11**.
-- تثبيت **Python 3.10 أو أحدث** من [python.org](https://www.python.org/downloads/) (مع تفعيل خيار **Add Python to PATH** أثناء التثبيت).
+- تثبيت **Python 3.8 أو أحدث** (ويُفضّل 3.10+) من [python.org](https://www.python.org/downloads/) (مع تفعيل خيار **Add Python to PATH** أثناء التثبيت).
 
 ### خطوات التثبيت والتشغيل
 1. انسخ مجلد البرنامج `takeout_photos_organizer` إلى جهازك (مثلاً `C:\Tools\takeout_photos_organizer`).

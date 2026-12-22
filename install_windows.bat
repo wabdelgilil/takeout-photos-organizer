@@ -10,6 +10,12 @@ if errorlevel 1 (
 call .venv\Scripts\activate.bat
 python -m pip install --upgrade pip
 pip install -r requirements.txt
+if errorlevel 1 (
+    echo.
+    echo فشل تثبيت بعض المكتبات. راجع رسالة الخطأ أعلاه.
+    pause
+    exit /b 1
+)
 echo.
 echo تم التثبيت بنجاح! يمكنك الآن تشغيل البرنامج عبر run_windows.bat
 pause
